@@ -1,0 +1,264 @@
+/* Virtue Hire Theme */
+:root {
+    --vh-primary: #4a5fc8;
+    --vh-primary-dark: #3d50b5;
+    --vh-primary-light: #6c7be8;
+    --vh-secondary: #00bcd4;
+    --vh-accent: #ff7043;
+    --vh-dark: #2c3e50;
+    --vh-light-gray: #f8f9fa;
+    --vh-medium-gray: #e9ecef;
+    --vh-text-gray: #6c757d;
+    --vh-white: #ffffff;
+}
+
+/* Prevent background scroll */
+.vh-login-wrapper {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Layout */
+.vh-login-container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+.vh-login-left {
+    flex: 1;
+    background: linear-gradient(135deg, var(--vh-primary), var(--vh-primary-dark));
+    color: var(--vh-white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 3rem;
+}
+
+.vh-login-brand {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.vh-login-subtitle {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    max-width: 400px;
+    line-height: 1.6;
+}
+
+.vh-login-right {
+    flex: 1;
+    background: var(--vh-light-gray);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto;
+}
+
+.vh-login-form,
+.vh-register-form {
+    background: var(--vh-white);
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.vh-login-title {
+    color: var(--vh-dark);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.vh-role-select {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+    color: var(--vh-text-gray);
+}
+
+.vh-login-input {
+    width: 100%;
+    padding: 0.9rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border: 2px solid var(--vh-medium-gray);
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.vh-login-input:focus {
+    border-color: var(--vh-primary);
+    box-shadow: 0 0 0 3px rgba(74, 95, 200, 0.2);
+}
+
+.vh-login-btn {
+    width: 100%;
+    padding: 0.9rem;
+    background: var(--vh-primary);
+    border: none;
+    border-radius: 8px;
+    color: var(--vh-white);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.vh-login-btn:hover {
+    background: var(--vh-primary-dark);
+}
+
+.vh-register-link {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: var(--vh-text-gray);
+}
+
+.vh-register-link span {
+    color: var(--vh-accent);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.vh-back-btn {
+    background: none;
+    border: none;
+    color: var(--vh-accent);
+    font-weight: bold;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* Dashboard styles */
+.vh-role-home {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, var(--vh-primary-light), var(--vh-secondary));
+    color: var(--vh-dark);
+    text-align: center;
+}
+
+.vh-logout-btn {
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 8px;
+    background: var(--vh-accent);
+    color: var(--vh-white);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.vh-logout-btn:hover {
+    background: var(--vh-primary-dark);
+}
+
+.vh-back-global {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    color: var(--vh-accent);
+    cursor: pointer;
+}
+
+.vh-back-btn {
+    background: none;
+    border: none;
+    color: var(--vh-accent);
+    font-weight: bold;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.vh-login-standalone-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f8f9fa;
+    overflow: hidden;
+    /* Disable scrolling */
+}
+
+.vh-login-standalone-container {
+    display: flex;
+    width: 900px;
+    height: auto;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.vh-login-left {
+    flex: 1;
+    background: #4A5FC8;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.vh-login-right {
+    flex: 1;
+    padding: 2rem;
+    position: relative;
+}
+
+.vh-back-global {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    color: #FF7043;
+}
+
+.vh-login-form,
+.vh-register-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.vh-login-input {
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.vh-login-btn {
+    background-color: #4A5FC8;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.vh-login-btn:hover {
+    background-color: #3d50b5;
+}
